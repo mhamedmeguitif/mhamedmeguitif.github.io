@@ -4,6 +4,7 @@ import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
 
 import '@/styles/tailwind.css'
+import '@/styles/portfolio.css'
 import 'focus-visible'
 
 function usePrevious(value) {
@@ -18,6 +19,10 @@ function usePrevious(value) {
 
 export default function App({ Component, pageProps, router }) {
   let previousPathname = usePrevious(router.pathname)
+
+  if (Component.standalone) {
+    return <Component {...pageProps} />
+  }
 
   return (
     <>

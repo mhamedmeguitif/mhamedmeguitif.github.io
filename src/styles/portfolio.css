@@ -1,0 +1,28 @@
+/* Home page styles. Everything is scoped to .pf so other pages are not affected. */
+.pf{--bg:#F4F5F2;--ink:#14171C;--muted:#454C56;--line:#D5D8D2;--accent:#0B5D56;--on:#FFFFFF;--card:#FFFFFF;transition:background .35s,color .35s;min-height:100vh;font-family:'IBM Plex Sans','IBM Plex Sans Arabic',system-ui,sans-serif}
+.dark .pf{--bg:#0E1116;--ink:#EEF0F3;--muted:#AEB6C2;--line:#2B313B;--accent:#6FD0C0;--on:#08110F;--card:#171C24;transition:background .35s,color .35s}
+.pf h1,.pf h2,.pf h3,.pf h4{font-weight:700}
+.pf ul{list-style:disc}
+.pf a{color:#0B5D56;text-underline-offset:3px}
+.pf a:hover{color:#07403B}
+.dark .pf a{color:#6FD0C0}
+.dark .pf footer{background:#05070A!important}
+.dark .pf footer a[href^="mailto"]{color:#14171C}
+.pf[dir="rtl"] *{letter-spacing:0!important}
+.pf[dir="rtl"] h1{line-height:1.35!important}
+.pf button{font:inherit;cursor:pointer}
+.pf button,.pf a{transition:transform .2s,background-color .25s,color .25s}
+.pf button:hover{transform:translateY(-2px)}
+@keyframes pf-rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes pf-grow{from{opacity:0;transform:scaleY(.2)}}
+.pf .rise{animation:pf-rise .7s ease-out both}
+.pf .ver{transform-origin:bottom;animation:pf-grow .5s ease-out both;transition:transform .2s}
+.pf .ver:hover{transform:translateY(-6px)}
+.pf .open{animation:pf-rise .35s ease-out}
+@supports (animation-timeline: view()){
+  .pf .reveal{animation-name:pf-rise;animation-timing-function:linear;animation-fill-mode:both;animation-timeline:view();animation-range:entry 0% entry 25%}
+}
+@media (prefers-reduced-motion: reduce){
+  .pf *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto!important}
+}

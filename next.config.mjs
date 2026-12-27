@@ -10,6 +10,8 @@ const nextConfig = {
     scrollRestoration: true,
   },
   images: {
+    // needed for the static export to GitHub Pages
+    unoptimized: true,
     domains: ['images.unsplash.com'],
   },
 }

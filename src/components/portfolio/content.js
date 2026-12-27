@@ -1,0 +1,218 @@
+// All the text of the home page. English is the key, AR holds the Arabic.
+export const cases = [
+  {
+    "id": "fleet",
+    "area": "Operations",
+    "title": "Fleet maintenance and trips",
+    "tags": "Fleet · Inventory · Logistics",
+    "summary": "Modules linking vehicle maintenance to spare parts, plus logistics trip management.",
+    "problem": "Parts and trips need to be followed from one place.",
+    "features": [
+      "Spare parts used on maintenance jobs",
+      "Logistics trip management"
+    ],
+    "label": "What it gives",
+    "result": "Parts used and trips are recorded inside Odoo, next to the rest of the business data."
+  },
+  {
+    "id": "hr",
+    "area": "HR",
+    "title": "HR and Saudi compliance",
+    "tags": "Attendance · Payroll · Nitaqat",
+    "summary": "Attendance and Saudization features on top of custom HR modules.",
+    "problem": "Local labour rules and attendance devices are outside standard Odoo.",
+    "features": [
+      "Overtime rounding rule set on the work schedule",
+      "Nitaqat (Saudization) module delivered in phases",
+      "Arabic translation",
+      "Version for Odoo 18"
+    ],
+    "label": "What it gives",
+    "result": "Saudization status and attendance rules are handled inside Odoo, with an Arabic interface."
+  },
+  {
+    "id": "kitchen",
+    "area": "Manufacturing",
+    "title": "Kitchen manufacturing ERP",
+    "tags": "MRP · 3D design · Shop floor",
+    "summary": "Made-to-order kitchens, from design to production. In progress.",
+    "problem": "Design, costing and production need to be one flow.",
+    "features": [
+      "3D cabinet designer inside Odoo",
+      "CSV import of cut lists",
+      "Configurator and costing",
+      "Manufacturing and shop floor",
+      "One-level approvals"
+    ],
+    "label": "The goal",
+    "result": "One connected flow, from the kitchen design to the shop floor."
+  },
+  {
+    "id": "pharma",
+    "area": "Healthcare",
+    "title": "Pharmacy on native Odoo",
+    "tags": "Warehouses · POS · Accounting",
+    "summary": "Reworking a pharmacy module to use Odoo warehouses, POS and accounting. In progress.",
+    "problem": "Users should be able to learn standard Odoo screens.",
+    "features": [
+      "One warehouse per pharmacy",
+      "Transfer approvals with lot selection",
+      "Nightly quarantine of expired batches",
+      "Barcode labels",
+      "Arabic point-of-sale screens"
+    ],
+    "label": "The goal",
+    "result": "Pharmacies work on standard Odoo screens, so staff training is simpler."
+  },
+  {
+    "id": "ksa",
+    "area": "Accounting",
+    "title": "Saudi invoices and reports",
+    "tags": "Invoicing · QWeb · Arabic",
+    "summary": "Custom invoice and sales reports for businesses in Saudi Arabia.",
+    "problem": "Standard layouts do not match each company.",
+    "features": [
+      "Invoice layouts",
+      "Sales reports"
+    ],
+    "label": "What it gives",
+    "result": "Invoices and sales reports laid out the way each business needs them."
+  }
+]
+
+export const steps = [
+  [
+    "1. Understand",
+    "I read the scope document and find what standard Odoo already covers."
+  ],
+  [
+    "2. Specify",
+    "I write a low-level requirement document and agree it with the teams involved."
+  ],
+  [
+    "3. Build",
+    "I write a custom module, reusing Odoo features before adding new code."
+  ],
+  [
+    "4. Review",
+    "Code goes through Git, so every change can be checked and traced."
+  ],
+  [
+    "5. Deploy",
+    "I deploy, support users and move the module to other versions when needed."
+  ]
+]
+
+export const AR = {
+  "Debugging": "حل الأخطاء",
+  "I'm good at debugging: I trace a problem to its cause and fix it.": "أجيد تتبع الأخطاء: أصل إلى سبب المشكلة وأصلحها.",
+  "Mhamed Meguitif": "امحمد مقيطيف",
+  "Light mode": "الوضع الفاتح",
+  "Dark mode": "الوضع الداكن",
+  "LinkedIn": "LinkedIn",
+  "GitHub": "GitHub",
+  "Work": "الأعمال",
+  "Process": "طريقة العمل",
+  "Experience": "الخبرة",
+  "Contact": "تواصل معي",
+  "Odoo developer at Fsolutions": "مطوّر أودو في Fsolutions",
+  "I build the Odoo modules that standard Odoo doesn't ship.": "أبني وحدات أودو التي لا تأتي مع أودو القياسي.",
+  "Custom apps, integrations and version migrations for companies that have outgrown the default setup: accounting, HR, operations and manufacturing.": "تطبيقات مخصصة وعمليات ربط وترحيل بين الإصدارات للشركات التي تجاوزت الإعداد الافتراضي: المحاسبة والموارد البشرية والعمليات والتصنيع.",
+  "See my work": "شاهد أعمالي",
+  "Contact me": "راسلني",
+  "Odoo versions I work with": "إصدارات أودو التي أعمل بها",
+  "Selected work": "أعمال مختارة",
+  "Filter by area, then open a case for the details. Client names and code stay private.": "صفِّ حسب المجال، ثم افتح أي مشروع لرؤية التفاصيل. أسماء العملاء والشيفرة تبقى خاصة.",
+  "The problem": "المشكلة",
+  "What is in it": "ما يتضمنه",
+  "How I work": "طريقة عملي",
+  "Skills": "المهارات",
+  "Odoo development": "تطوير أودو",
+  "Python, ORM, XML views, XPath, OWL, JavaScript, QWeb reports.": "Python وORM وواجهات XML وXPath وOWL وJavaScript وتقارير QWeb.",
+  "Data and servers": "البيانات والخوادم",
+  "PostgreSQL, Docker, Linux, Git and GitLab.": "PostgreSQL وDocker وLinux وGit وGitLab.",
+  "Background": "الخلفية",
+  "Networking (CCNA, HCIA), web development with the MERN stack.": "الشبكات (CCNA وHCIA)، وتطوير الويب باستخدام MERN.",
+  "Mar 2025 – Present": "مارس 2025 – الآن",
+  "Odoo Developer, Fsolutions": "مطوّر أودو، Fsolutions",
+  "Custom modules on Odoo 18 and 20.": "وحدات مخصصة على أودو 18 و20.",
+  "Jan 2023 – Mar 2025": "يناير 2023 – مارس 2025",
+  "Technical Odoo Developer, INSIDJAM ERP": "مطوّر أودو تقني، INSIDJAM ERP",
+  "Boumerdès, Algeria. Custom apps, deployment and client support.": "بومرداس، الجزائر. تطبيقات مخصصة ونشر ودعم العملاء.",
+  "Sep – Dec 2022": "سبتمبر – ديسمبر 2022",
+  "Technical Odoo Developer, SOGESI": "مطوّر أودو تقني، SOGESI",
+  "Tlemcen, Algeria. New modules, customisation and Scrum master role.": "تلمسان، الجزائر. وحدات جديدة وتخصيص ودور Scrum Master.",
+  "2017 – 2022": "2017 – 2022",
+  "Master's and Computer Systems Engineer degrees": "شهادتا الماستر ومهندس أنظمة الحاسوب",
+  "Higher School in Computer Science, Sidi Bel Abbès.": "المدرسة العليا للإعلام الآلي، سيدي بلعباس.",
+  "Start your message here": "ابدأ رسالتك من هنا",
+  "Pick what you need. The button opens an email with the subject filled in.": "اختر ما تحتاجه. يفتح الزر رسالة بريد بعنوان جاهز.",
+  "Email me about": "راسلني بخصوص",
+  "A custom module": "وحدة مخصصة",
+  "An integration": "ربط مع نظام آخر",
+  "A version migration": "ترحيل إلى إصدار آخر",
+  "Support": "الدعم الفني",
+  "All": "الكل",
+  "Operations": "العمليات",
+  "HR": "الموارد البشرية",
+  "Manufacturing": "التصنيع",
+  "Healthcare": "الصحة",
+  "Accounting": "المحاسبة",
+  "Details": "التفاصيل",
+  "Close": "إغلاق",
+  "Fleet maintenance and trips": "صيانة الأسطول والرحلات",
+  "Fleet · Inventory · Logistics": "الأسطول · المخزون · اللوجستيك",
+  "Modules linking vehicle maintenance to spare parts, plus logistics trip management.": "وحدات تربط صيانة المركبات بقطع الغيار، مع إدارة رحلات النقل.",
+  "Parts and trips need to be followed from one place.": "الحاجة إلى متابعة القطع والرحلات من مكان واحد.",
+  "Spare parts used on maintenance jobs": "قطع الغيار المستعملة في أعمال الصيانة",
+  "Logistics trip management": "إدارة رحلات النقل",
+  "What it gives": "الفائدة",
+  "Parts used and trips are recorded inside Odoo, next to the rest of the business data.": "تُسجَّل القطع المستعملة والرحلات داخل أودو، إلى جانب بقية بيانات المؤسسة.",
+  "HR and Saudi compliance": "الموارد البشرية والأنظمة السعودية",
+  "Attendance · Payroll · Nitaqat": "الحضور · الرواتب · نطاقات",
+  "Attendance and Saudization features on top of custom HR modules.": "خصائص الحضور والسعودة فوق وحدات موارد بشرية مخصصة.",
+  "Local labour rules and attendance devices are outside standard Odoo.": "أنظمة العمل المحلية وأجهزة البصمة غير مشمولة في أودو القياسي.",
+  "Overtime rounding rule set on the work schedule": "قاعدة تقريب العمل الإضافي تُضبط في جدول العمل",
+  "Nitaqat (Saudization) module delivered in phases": "وحدة نطاقات (السعودة) على مراحل",
+  "Arabic translation": "ترجمة عربية",
+  "Version for Odoo 18": "نسخة لأودو 18",
+  "Saudization status and attendance rules are handled inside Odoo, with an Arabic interface.": "تُدار حالة السعودة وقواعد الحضور داخل أودو بواجهة عربية.",
+  "Kitchen manufacturing ERP": "نظام ERP لتصنيع المطابخ",
+  "MRP · 3D design · Shop floor": "التصنيع · تصميم ثلاثي الأبعاد · الورشة",
+  "Made-to-order kitchens, from design to production. In progress.": "مطابخ حسب الطلب، من التصميم إلى الإنتاج. قيد الإنجاز.",
+  "Design, costing and production need to be one flow.": "يجب أن يكون التصميم والتكلفة والإنتاج في مسار واحد.",
+  "3D cabinet designer inside Odoo": "مصمم خزائن ثلاثي الأبعاد داخل أودو",
+  "CSV import of cut lists": "استيراد قوائم القص بصيغة CSV",
+  "Configurator and costing": "أداة التهيئة وحساب التكلفة",
+  "Manufacturing and shop floor": "التصنيع ومتابعة الورشة",
+  "One-level approvals": "موافقات بمستوى واحد",
+  "The goal": "الهدف",
+  "One connected flow, from the kitchen design to the shop floor.": "مسار واحد متصل، من تصميم المطبخ إلى الورشة.",
+  "Pharmacy on native Odoo": "الصيدلية على أودو القياسي",
+  "Warehouses · POS · Accounting": "المستودعات · نقاط البيع · المحاسبة",
+  "Reworking a pharmacy module to use Odoo warehouses, POS and accounting. In progress.": "إعادة بناء وحدة صيدلية لتستخدم مستودعات أودو ونقاط البيع والمحاسبة. قيد الإنجاز.",
+  "Users should be able to learn standard Odoo screens.": "يجب أن يتعلم المستخدمون شاشات أودو القياسية.",
+  "One warehouse per pharmacy": "مستودع لكل صيدلية",
+  "Transfer approvals with lot selection": "موافقة على التحويلات مع اختيار الدفعات",
+  "Nightly quarantine of expired batches": "عزل الدفعات منتهية الصلاحية كل ليلة",
+  "Barcode labels": "ملصقات الباركود",
+  "Arabic point-of-sale screens": "شاشات نقاط بيع عربية",
+  "Pharmacies work on standard Odoo screens, so staff training is simpler.": "تعمل الصيدليات على شاشات أودو القياسية، فيصبح تدريب الموظفين أسهل.",
+  "Saudi invoices and reports": "الفواتير والتقارير السعودية",
+  "Invoicing · QWeb · Arabic": "الفوترة · QWeb · العربية",
+  "Custom invoice and sales reports for businesses in Saudi Arabia.": "فواتير وتقارير مبيعات مخصصة للمؤسسات في السعودية.",
+  "Standard layouts do not match each company.": "القوالب القياسية لا تناسب كل شركة.",
+  "Invoice layouts": "قوالب الفواتير",
+  "Sales reports": "تقارير المبيعات",
+  "Invoices and sales reports laid out the way each business needs them.": "فواتير وتقارير مبيعات مصممة كما تحتاجها كل مؤسسة.",
+  "1. Understand": "1. الفهم",
+  "2. Specify": "2. التوصيف",
+  "3. Build": "3. البناء",
+  "4. Review": "4. المراجعة",
+  "5. Deploy": "5. النشر",
+  "I read the scope document and find what standard Odoo already covers.": "أقرأ وثيقة المتطلبات وأحدد ما يغطيه أودو القياسي.",
+  "I write a low-level requirement document and agree it with the teams involved.": "أكتب وثيقة متطلبات تفصيلية وأتفق عليها مع الفرق المعنية.",
+  "I write a custom module, reusing Odoo features before adding new code.": "أكتب وحدة مخصصة، وأعيد استخدام خصائص أودو قبل إضافة شيفرة جديدة.",
+  "Code goes through Git, so every change can be checked and traced.": "تمر الشيفرة عبر Git، فيمكن فحص كل تغيير وتتبعه.",
+  "I deploy, support users and move the module to other versions when needed.": "أنشر الوحدة وأدعم المستخدمين وأنقلها إلى إصدارات أخرى عند الحاجة."
+}
